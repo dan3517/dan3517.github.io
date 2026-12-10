@@ -19,7 +19,9 @@ To preview over HTTP with Python installed, run `python -m http.server 8000` fro
 
 ## Update the site
 
-Add real projects as list items in the `project-list` element in `index.html`. Each item can contain a project name linked to its public repository or live site. Change layout and color in `style.css`.
+Add projects as list items in the `project-list` element in `index.html`. Change layout and color in `style.css`.
+
+IPAM runs separately from this static site. Once its public HTTPS endpoint is ready, add an **Open IPAM** link in the IPAM entry's `project-details` block and point it to the verified service URL.
 
 ## Publish
 
